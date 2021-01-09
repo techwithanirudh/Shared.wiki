@@ -88,4 +88,4 @@ function drawHand(ctx, pos, length, width) {
 </script>
 
 </body>
-</html>```
+</html>`
